@@ -1,0 +1,10 @@
+# ninja log v5
+37	1700	8192225850450783	RideCARE_autogen/timestamp	4a98857d007d163e
+37	1700	8192225850450783	RideCARE_autogen/mocs_compilation.cpp	4a98857d007d163e
+37	1700	8192225850450783	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/timestamp	4a98857d007d163e
+37	1700	8192225850450783	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/mocs_compilation.cpp	4a98857d007d163e
+1833	3968	8192225874696465	CMakeFiles/RideCARE.dir/qrcodegen.cpp.obj	fdf7cea8a7c1fce7
+1740	6007	8192225895145503	CMakeFiles/RideCARE.dir/main.cpp.obj	b31a7ca059b9b52a
+1710	6042	8192225895465547	CMakeFiles/RideCARE.dir/RideCARE_autogen/mocs_compilation.cpp.obj	c5b7ba214b21b38e
+1791	6786	8192225902974477	CMakeFiles/RideCARE.dir/aparelho.cpp.obj	d21a8b0fe9a9915a
+6787	8700	8192225922043666	RideCARE.exe	e87546fc6c9189fc
