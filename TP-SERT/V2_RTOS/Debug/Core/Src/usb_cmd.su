@@ -1,0 +1,9 @@
+../Core/Src/usb_cmd.c:27:12:is_arg	16	static
+../Core/Src/usb_cmd.c:32:23:parse_led	24	static
+../Core/Src/usb_cmd.c:42:23:parse_ppm	32	static
+../Core/Src/usb_cmd.c:55:16:usb_cmd_parse	72	static
+../Core/Src/usb_cmd.c:116:6:usb_cmd_rx_isr	24	static,ignoring_inline_asm
+../Core/Src/usb_cmd.c:132:10:usb_cmd_rx_dropped	4	static
+../Core/Src/usb_cmd.c:138:13:handle_line	32	static
+../Core/Src/usb_cmd.c:165:13:usb_task	64	static
+../Core/Src/usb_cmd.c:214:6:usb_cmd_init	32	static,ignoring_inline_asm

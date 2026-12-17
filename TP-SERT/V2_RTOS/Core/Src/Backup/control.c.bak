@@ -1,0 +1,7 @@
+/* Arbitragem: emergencia > USB > botao (tarefa Control) */
+#include "control.h"
+
+void control_init(void)
+{
+  /* TODO */
+}

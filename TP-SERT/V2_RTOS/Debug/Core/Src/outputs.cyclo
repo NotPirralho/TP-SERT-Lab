@@ -1,0 +1,15 @@
+../Core/Src/outputs.c:31:13:apply_buzzer	4
+../Core/Src/outputs.c:47:13:led_level	3
+../Core/Src/outputs.c:57:13:apply_led	2
+../Core/Src/outputs.c:69:6:outputs_init	2
+../Core/Src/outputs.c:82:6:outputs_lock	1
+../Core/Src/outputs.c:87:6:outputs_unlock	1
+../Core/Src/outputs.c:92:6:outputs_beat	3
+../Core/Src/outputs.c:105:6:outputs_led2	1
+../Core/Src/outputs.c:111:6:outputs_led3	1
+../Core/Src/outputs.c:116:6:outputs_set_led_mode	3
+../Core/Src/outputs.c:125:12:outputs_get_led_mode	3
+../Core/Src/outputs.c:130:6:outputs_set_mute	1
+../Core/Src/outputs.c:136:6:outputs_is_muted	1
+../Core/Src/outputs.c:141:6:outputs_set_silenced	1
+../Core/Src/outputs.c:147:6:outputs_is_silenced	1

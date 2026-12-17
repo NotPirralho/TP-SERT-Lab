@@ -1,0 +1,9 @@
+/* Botao: ISR, debounce e deteccao de padroes (tarefa Button) */
+#ifndef BUTTON_H
+#define BUTTON_H
+
+#include "app_types.h"
+
+void button_init(void);
+
+#endif /* BUTTON_H */

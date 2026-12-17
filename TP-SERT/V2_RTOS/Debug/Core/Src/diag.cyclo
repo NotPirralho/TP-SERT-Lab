@@ -1,0 +1,2 @@
+../Core/Src/diag.c:14:6:diag_register	3
+../Core/Src/diag.c:24:6:diag_report	3

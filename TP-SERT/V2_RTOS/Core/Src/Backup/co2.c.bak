@@ -1,0 +1,7 @@
+/* Sensor de CO2 simulado ou real, amostragem de 1 s (tarefa CO2) */
+#include "co2.h"
+
+void co2_init(void)
+{
+  /* TODO */
+}

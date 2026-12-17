@@ -1,0 +1,26 @@
+/* Tipos partilhados entre modulos (V2 RTOS). */
+#ifndef APP_TYPES_H
+#define APP_TYPES_H
+
+#include <stdint.h>
+
+/* Eventos que chegam a tarefa Control pela fila q_events */
+typedef enum
+{
+  EV_BTN_SINGLE,    /* clique simples            */
+  EV_BTN_DOUBLE,    /* duplo clique              */
+  EV_BTN_TRIPLE,    /* triplo clique (ou mais)   */
+  EV_BTN_LONG,      /* long press                */
+  EV_CMD,           /* comando USB valido        */
+  EV_CO2_SAMPLE,    /* amostra de CO2 (ppm)      */
+  EV_PATTERN_DONE   /* Modo B terminou sozinho   */
+} event_type_t;
+
+typedef struct
+{
+  event_type_t type;
+  int32_t      value;      /* ppm, argumento de comando, ... */
+  uint32_t     timestamp;  /* ms                              */
+} app_event_t;
+
+#endif /* APP_TYPES_H */

@@ -1,0 +1,7 @@
+/* Acesso ao hardware: PWM do buzzer e LEDs 1, 2 e 3 (protegido por mutex) */
+#include "outputs.h"
+
+void outputs_init(void)
+{
+  /* TODO */
+}

@@ -1,0 +1,8 @@
+/* Receção USB: monta linhas e interpreta comandos (tarefa USB) */
+#include "usb_cmd.h"
+
+
+void usb_cmd_init(void)
+{
+  /* TODO */
+}

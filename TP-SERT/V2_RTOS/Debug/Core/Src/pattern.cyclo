@@ -1,0 +1,14 @@
+../Core/Src/pattern.c:64:17:tone_for	2
+../Core/Src/pattern.c:69:13:led2_level	3
+../Core/Src/pattern.c:77:13:stale	1
+../Core/Src/pattern.c:83:13:buz_cb	2
+../Core/Src/pattern.c:92:13:led2_cb	2
+../Core/Src/pattern.c:102:13:pattern_process	11
+../Core/Src/pattern.c:153:13:pattern_task	2
+../Core/Src/pattern.c:169:6:pattern_start	3
+../Core/Src/pattern.c:198:6:pattern_stop	2
+../Core/Src/pattern.c:218:16:pattern_mode	1
+../Core/Src/pattern.c:226:13:pattern_mode_name	2
+../Core/Src/pattern.c:231:5:pattern_set_freq	4
+../Core/Src/pattern.c:243:10:pattern_freq	1
+../Core/Src/pattern.c:251:6:pattern_init	5

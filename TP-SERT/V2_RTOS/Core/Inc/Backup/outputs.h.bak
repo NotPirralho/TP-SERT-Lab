@@ -1,0 +1,9 @@
+/* Acesso ao hardware: PWM do buzzer e LEDs 1, 2 e 3 (protegido por mutex) */
+#ifndef OUTPUTS_H
+#define OUTPUTS_H
+
+#include "app_types.h"
+
+void outputs_init(void);
+
+#endif /* OUTPUTS_H */

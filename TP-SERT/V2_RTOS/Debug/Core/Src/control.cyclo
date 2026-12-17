@@ -1,0 +1,15 @@
+../Core/Src/control.c:32:5:control_post	3
+../Core/Src/control.c:46:10:control_events_lost	1
+../Core/Src/control.c:51:20:led_mode_name	3
+../Core/Src/control.c:58:13:emergency_enter	1
+../Core/Src/control.c:75:13:emergency_exit	1
+../Core/Src/control.c:87:13:on_co2_sample	5
+../Core/Src/control.c:101:13:cmd_led	1
+../Core/Src/control.c:110:13:cmd_freq	3
+../Core/Src/control.c:124:13:cmd_thr	2
+../Core/Src/control.c:137:13:cmd_help	1
+../Core/Src/control.c:145:13:cmd_status	5
+../Core/Src/control.c:165:12:is_actuating_cmd	7
+../Core/Src/control.c:171:12:is_button_click	4
+../Core/Src/control.c:176:13:control_task	27
+../Core/Src/control.c:258:6:control_init	3

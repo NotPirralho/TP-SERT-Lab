@@ -1,0 +1,9 @@
+/* Sensor de CO2 simulado ou real, amostragem de 1 s (tarefa CO2) */
+#ifndef CO2_H
+#define CO2_H
+
+#include "app_types.h"
+
+void co2_init(void);
+
+#endif /* CO2_H */

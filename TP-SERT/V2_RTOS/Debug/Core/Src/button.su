@@ -1,0 +1,8 @@
+../Core/Src/button.c:36:6:button_isr	16	static,ignoring_inline_asm
+../Core/Src/button.c:48:13:pressed_now	8	static
+../Core/Src/button.c:53:13:reached	16	static
+../Core/Src/button.c:58:19:ticks_until	24	static
+../Core/Src/button.c:64:13:emit	32	static
+../Core/Src/button.c:76:13:classify	16	static
+../Core/Src/button.c:97:13:button_task	56	static
+../Core/Src/button.c:184:6:button_init	24	static,ignoring_inline_asm

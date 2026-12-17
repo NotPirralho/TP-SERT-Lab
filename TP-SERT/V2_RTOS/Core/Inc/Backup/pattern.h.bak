@@ -1,0 +1,9 @@
+/* Padroes temporizados do buzzer e dos LEDs (software timers e tarefa Pattern) */
+#ifndef PATTERN_H
+#define PATTERN_H
+
+#include "app_types.h"
+
+void pattern_init(void);
+
+#endif /* PATTERN_H */

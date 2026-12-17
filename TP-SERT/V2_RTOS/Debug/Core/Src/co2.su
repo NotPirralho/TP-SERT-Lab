@@ -1,0 +1,4 @@
+../Core/Src/co2.c:15:6:co2_set	16	static
+../Core/Src/co2.c:22:9:co2_get	16	static
+../Core/Src/co2.c:32:13:co2_task	32	static
+../Core/Src/co2.c:50:6:co2_init	24	static,ignoring_inline_asm

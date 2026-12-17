@@ -1,0 +1,2 @@
+../Core/Src/diag.c:14:6:diag_register	16	static
+../Core/Src/diag.c:24:6:diag_report	40	static

@@ -1,0 +1,9 @@
+/* Receção USB: monta linhas e interpreta comandos (tarefa USB) */
+#ifndef USB_CMD_H
+#define USB_CMD_H
+
+#include "app_types.h"
+
+void usb_cmd_init(void);
+
+#endif /* USB_CMD_H */

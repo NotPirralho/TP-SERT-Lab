@@ -1,0 +1,8 @@
+../Core/Src/button.c:36:6:button_isr	3
+../Core/Src/button.c:48:13:pressed_now	1
+../Core/Src/button.c:53:13:reached	1
+../Core/Src/button.c:58:19:ticks_until	1
+../Core/Src/button.c:64:13:emit	1
+../Core/Src/button.c:76:13:classify	5
+../Core/Src/button.c:97:13:button_task	15
+../Core/Src/button.c:184:6:button_init	2
