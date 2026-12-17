@@ -45,4 +45,5 @@ private:
     QString aviso = "Sem avisos";
     bool emergencia = false;
     QString aceleracao = "CONSTANTE";
+    double aceleracaoValor = 0.0;     // valor em m/s², para a Firebase
 };

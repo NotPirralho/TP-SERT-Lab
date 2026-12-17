@@ -840,6 +840,7 @@
   /Users/sora/Qt/6.12.1/macos/include/QtCore/QJsonObject \
   /Users/sora/Qt/6.12.1/macos/include/QtCore/QTimer \
   /Users/sora/Qt/6.12.1/macos/include/QtNetwork/QNetworkAccessManager \
+  /Users/sora/Qt/6.12.1/macos/include/QtNetwork/QUdpSocket \
   /Users/sora/Qt/6.12.1/macos/include/QtSerialPort/QSerialPort \
   /Users/sora/Qt/6.12.1/macos/include/QtWidgets/QLabel \
   /Users/sora/Qt/6.12.1/macos/include/QtWidgets/QWidget \
@@ -1047,6 +1048,7 @@
   /Users/sora/Qt/6.12.1/macos/lib/QtNetwork.framework/Versions/A/Headers/qtnetwork-config.h \
   /Users/sora/Qt/6.12.1/macos/lib/QtNetwork.framework/Versions/A/Headers/qtnetworkexports.h \
   /Users/sora/Qt/6.12.1/macos/lib/QtNetwork.framework/Versions/A/Headers/qtnetworkglobal.h \
+  /Users/sora/Qt/6.12.1/macos/lib/QtNetwork.framework/Versions/A/Headers/qudpsocket.h \
   /Users/sora/Qt/6.12.1/macos/lib/QtSerialPort.framework/Versions/A/Headers/qserialport.h \
   /Users/sora/Qt/6.12.1/macos/lib/QtSerialPort.framework/Versions/A/Headers/qserialportglobal.h \
   /Users/sora/Qt/6.12.1/macos/lib/QtSerialPort.framework/Versions/A/Headers/qtserialportexports.h \

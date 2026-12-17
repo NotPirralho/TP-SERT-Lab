@@ -67,9 +67,14 @@ Aparelho::Aparelho(QWidget *parent) : QWidget(parent)
     spinAcel->setRange(-5, 5);
     spinAcel->setSingleStep(0.5);
     connect(spinAcel, &QDoubleSpinBox::valueChanged, this, [this](double v) {
+        aceleracaoValor = v;
         aceleracao = v > 0.5 ? "POSITIVA" : v < -0.5 ? "NEGATIVA" : "CONSTANTE";
         desenhar();
         publicarEstado();
+        // histórico para os gráficos da app
+        enviar("POST", "aceleracaoHistorico/" + VIATURA,
+               {{"valor", v},
+                {"timestamp", QJsonObject{{".sv", "timestamp"}}}});
     });
 
     auto *editAviso = new QLineEdit;
@@ -240,11 +245,13 @@ void Aparelho::enviar(const QByteArray &metodo, const QString &caminho, const QJ
 
 void Aparelho::publicarEstado()
 {
-    enviar("PUT", "estado/" + VIATURA,
+    // PATCH (e não PUT) para não apagar lat/lng nem outros campos de estado/<viatura>
+    enviar("PATCH", "estado/" + VIATURA,
            {{"ocupantes", ocupantes},
-            {"aceleracao", aceleracao},
+            {"aceleracao", aceleracaoValor},
+            {"tendencia", aceleracao},
             {"emergencia", emergencia},
-            {"timestamp", QJsonObject{{".sv", "timestamp"}}}});   // hora do servidor
+            {"timestamp", QJsonObject{{".sv", "timestamp"}}}});
 }
 
 void Aparelho::registarEmergencia()
