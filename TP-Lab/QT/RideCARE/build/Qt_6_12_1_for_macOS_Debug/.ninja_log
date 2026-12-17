@@ -1,0 +1,10 @@
+# ninja log v6
+0	199	1797534899417300799	RideCARE_autogen/timestamp	275f962428b4d8e4
+0	199	1797534899417300799	RideCARE_autogen/mocs_compilation.cpp	275f962428b4d8e4
+0	199	1797534899417300799	/Users/sora/Documents/Mestrado/1semestre/Untitled/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Qt_6_12_1_for_macOS_Debug/RideCARE_autogen/timestamp	275f962428b4d8e4
+0	199	1797534899417300799	/Users/sora/Documents/Mestrado/1semestre/Untitled/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Qt_6_12_1_for_macOS_Debug/RideCARE_autogen/mocs_compilation.cpp	275f962428b4d8e4
+201	686	1797534899429374435	CMakeFiles/RideCARE.dir/qrcodegen.cpp.o	d074c1d34e8f0b4d
+201	1044	1797534899429164311	CMakeFiles/RideCARE.dir/main.cpp.o	475a315389c61310
+201	1077	1797534899428982353	CMakeFiles/RideCARE.dir/RideCARE_autogen/mocs_compilation.cpp.o	e5955771628e4aae
+201	1150	1797534899429273477	CMakeFiles/RideCARE.dir/aparelho.cpp.o	40e9bd8a02d510c4
+1151	1265	1797534900378631814	RideCARE	6b0b0f98e5825a97

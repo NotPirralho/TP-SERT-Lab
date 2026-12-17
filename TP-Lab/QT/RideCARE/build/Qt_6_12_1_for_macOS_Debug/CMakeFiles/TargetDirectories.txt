@@ -1,0 +1,5 @@
+/Users/sora/Documents/Mestrado/1semestre/Untitled/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Qt_6_12_1_for_macOS_Debug/CMakeFiles/RideCARE.dir
+/Users/sora/Documents/Mestrado/1semestre/Untitled/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Qt_6_12_1_for_macOS_Debug/CMakeFiles/edit_cache.dir
+/Users/sora/Documents/Mestrado/1semestre/Untitled/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Qt_6_12_1_for_macOS_Debug/CMakeFiles/rebuild_cache.dir
+/Users/sora/Documents/Mestrado/1semestre/Untitled/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Qt_6_12_1_for_macOS_Debug/CMakeFiles/RideCARE_autogen_timestamp_deps.dir
+/Users/sora/Documents/Mestrado/1semestre/Untitled/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Qt_6_12_1_for_macOS_Debug/CMakeFiles/RideCARE_autogen.dir
