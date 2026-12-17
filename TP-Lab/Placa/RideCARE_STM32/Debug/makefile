@@ -68,8 +68,8 @@ all: main-build
 main-build: RideCARE_STM32.elf secondary-outputs
 
 # Tool invocations
-RideCARE_STM32.elf RideCARE_STM32.map: $(OBJS) $(USER_OBJS) C:\Users\biaaf\Downloads\RideCARE_STM32\RideCARE_STM32\STM32F407VGTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "RideCARE_STM32.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\biaaf\Downloads\RideCARE_STM32\RideCARE_STM32\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="RideCARE_STM32.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+RideCARE_STM32.elf RideCARE_STM32.map: $(OBJS) $(USER_OBJS) /Users/sora/Documents/Mestrado/1semestre/Untitled/TP-SERT-Lab/TP-Lab/Placa/RideCARE_STM32/STM32F407VGTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "RideCARE_STM32.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/Users/sora/Documents/Mestrado/1semestre/Untitled/TP-SERT-Lab/TP-Lab/Placa/RideCARE_STM32/STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="RideCARE_STM32.map" -Wl,--gc-sections -static -z noexecstack --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

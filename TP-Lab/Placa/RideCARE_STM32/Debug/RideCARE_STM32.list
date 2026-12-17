@@ -39,15 +39,15 @@ Idx Name          Size      VMA       LMA       File off  Algn
                   CONTENTS, READONLY, DEBUGGING, OCTETS
  17 .debug_macro  00025dd2  00000000  00000000  00032713  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 18 .debug_line   0001d70d  00000000  00000000  000584e5  2**0
+ 18 .debug_line   0001cc98  00000000  00000000  000584e5  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 19 .debug_str    000d6630  00000000  00000000  00075bf2  2**0
+ 19 .debug_str    000d666a  00000000  00000000  0007517d  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 20 .comment      00000043  00000000  00000000  0014c222  2**0
+ 20 .comment      00000043  00000000  00000000  0014b7e7  2**0
                   CONTENTS, READONLY
- 21 .debug_frame  0000627c  00000000  00000000  0014c268  2**2
+ 21 .debug_frame  0000627c  00000000  00000000  0014b82c  2**2
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 22 .debug_line_str 00000065  00000000  00000000  001524e4  2**0
+ 22 .debug_line_str 00000088  00000000  00000000  00151aa8  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
 
 Disassembly of section .text:
@@ -87,8 +87,8 @@ Disassembly of section .text:
  80001d6:	bf08      	it	eq
  80001d8:	2800      	cmpeq	r0, #0
  80001da:	bf1c      	itt	ne
- 80001dc:	f04f 31ff 	movne.w	r1, #4294967295
- 80001e0:	f04f 30ff 	movne.w	r0, #4294967295
+ 80001dc:	f04f 31ff 	movne.w	r1, #4294967295	@ 0xffffffff
+ 80001e0:	f04f 30ff 	movne.w	r0, #4294967295	@ 0xffffffff
  80001e4:	f000 b988 	b.w	80004f8 <__aeabi_idiv0>
  80001e8:	f1ad 0c08 	sub.w	ip, sp, #8
  80001ec:	e96d ce04 	strd	ip, lr, [sp, #-16]!
@@ -127,7 +127,7 @@ Disassembly of section .text:
  8000248:	4290      	cmp	r0, r2
  800024a:	d909      	bls.n	8000260 <__udivmoddi4+0x60>
  800024c:	18b2      	adds	r2, r6, r2
- 800024e:	f101 3cff 	add.w	ip, r1, #4294967295
+ 800024e:	f101 3cff 	add.w	ip, r1, #4294967295	@ 0xffffffff
  8000252:	f080 80ee 	bcs.w	8000432 <__udivmoddi4+0x232>
  8000256:	4290      	cmp	r0, r2
  8000258:	f240 80eb 	bls.w	8000432 <__udivmoddi4+0x232>
@@ -142,7 +142,7 @@ Disassembly of section .text:
  8000274:	42a7      	cmp	r7, r4
  8000276:	d909      	bls.n	800028c <__udivmoddi4+0x8c>
  8000278:	1934      	adds	r4, r6, r4
- 800027a:	f100 32ff 	add.w	r2, r0, #4294967295
+ 800027a:	f100 32ff 	add.w	r2, r0, #4294967295	@ 0xffffffff
  800027e:	f080 80da 	bcs.w	8000436 <__udivmoddi4+0x236>
  8000282:	42a7      	cmp	r7, r4
  8000284:	f240 80d7 	bls.w	8000436 <__udivmoddi4+0x236>
@@ -195,7 +195,7 @@ Disassembly of section .text:
  8000308:	4290      	cmp	r0, r2
  800030a:	d907      	bls.n	800031c <__udivmoddi4+0x11c>
  800030c:	18b2      	adds	r2, r6, r2
- 800030e:	f107 38ff 	add.w	r8, r7, #4294967295
+ 800030e:	f107 38ff 	add.w	r8, r7, #4294967295	@ 0xffffffff
  8000312:	d202      	bcs.n	800031a <__udivmoddi4+0x11a>
  8000314:	4290      	cmp	r0, r2
  8000316:	f200 80e2 	bhi.w	80004de <__udivmoddi4+0x2de>
@@ -209,7 +209,7 @@ Disassembly of section .text:
  8000330:	45a4      	cmp	ip, r4
  8000332:	d907      	bls.n	8000344 <__udivmoddi4+0x144>
  8000334:	1934      	adds	r4, r6, r4
- 8000336:	f100 32ff 	add.w	r2, r0, #4294967295
+ 8000336:	f100 32ff 	add.w	r2, r0, #4294967295	@ 0xffffffff
  800033a:	d202      	bcs.n	8000342 <__udivmoddi4+0x142>
  800033c:	45a4      	cmp	ip, r4
  800033e:	f200 80cb 	bhi.w	80004d8 <__udivmoddi4+0x2d8>
@@ -237,7 +237,7 @@ Disassembly of section .text:
  8000388:	fa02 f201 	lsl.w	r2, r2, r1
  800038c:	d90a      	bls.n	80003a4 <__udivmoddi4+0x1a4>
  800038e:	eb1c 0404 	adds.w	r4, ip, r4
- 8000392:	f100 3aff 	add.w	sl, r0, #4294967295
+ 8000392:	f100 3aff 	add.w	sl, r0, #4294967295	@ 0xffffffff
  8000396:	f080 809b 	bcs.w	80004d0 <__udivmoddi4+0x2d0>
  800039a:	42a7      	cmp	r7, r4
  800039c:	f240 8098 	bls.w	80004d0 <__udivmoddi4+0x2d0>
@@ -252,7 +252,7 @@ Disassembly of section .text:
  80003b8:	45a6      	cmp	lr, r4
  80003ba:	d909      	bls.n	80003d0 <__udivmoddi4+0x1d0>
  80003bc:	eb1c 0404 	adds.w	r4, ip, r4
- 80003c0:	f103 37ff 	add.w	r7, r3, #4294967295
+ 80003c0:	f103 37ff 	add.w	r7, r3, #4294967295	@ 0xffffffff
  80003c4:	f080 8082 	bcs.w	80004cc <__udivmoddi4+0x2cc>
  80003c8:	45a6      	cmp	lr, r4
  80003ca:	d97f      	bls.n	80004cc <__udivmoddi4+0x2cc>
@@ -314,7 +314,7 @@ Disassembly of section .text:
  8000468:	fa04 f403 	lsl.w	r4, r4, r3
  800046c:	d93a      	bls.n	80004e4 <__udivmoddi4+0x2e4>
  800046e:	1871      	adds	r1, r6, r1
- 8000470:	f107 30ff 	add.w	r0, r7, #4294967295
+ 8000470:	f107 30ff 	add.w	r0, r7, #4294967295	@ 0xffffffff
  8000474:	d201      	bcs.n	800047a <__udivmoddi4+0x27a>
  8000476:	4588      	cmp	r8, r1
  8000478:	d81f      	bhi.n	80004ba <__udivmoddi4+0x2ba>
@@ -327,7 +327,7 @@ Disassembly of section .text:
  8000490:	42ba      	cmp	r2, r7
  8000492:	d22f      	bcs.n	80004f4 <__udivmoddi4+0x2f4>
  8000494:	18b2      	adds	r2, r6, r2
- 8000496:	f108 31ff 	add.w	r1, r8, #4294967295
+ 8000496:	f108 31ff 	add.w	r1, r8, #4294967295	@ 0xffffffff
  800049a:	d2c6      	bcs.n	800042a <__udivmoddi4+0x22a>
  800049c:	42ba      	cmp	r2, r7
  800049e:	d2c4      	bcs.n	800042a <__udivmoddi4+0x22a>
@@ -472,7 +472,7 @@ static void button_task(void *arg)
   for (;;)
   {
     ulTaskNotifyTake(pdTRUE, portMAX_DELAY);                 /* espera um flanco */
- 800058c:	f04f 31ff 	mov.w	r1, #4294967295
+ 800058c:	f04f 31ff 	mov.w	r1, #4294967295	@ 0xffffffff
  8000590:	2001      	movs	r0, #1
  8000592:	f008 fe1d 	bl	80091d0 <ulTaskNotifyTake>
     while (ulTaskNotifyTake(pdTRUE, pdMS_TO_TICKS(DEBOUNCE_MS)) != 0) { }  /* estabilizar */
@@ -2020,7 +2020,7 @@ LoopFillZerobss:
 
 /* Call static constructors */
     bl __libc_init_array
- 8000d72:	f00a f911 	bl	800af98 <__libc_init_array>
+ 8000d72:	f00a f8b3 	bl	800aedc <__libc_init_array>
 /* Call the application's entry point.*/
   bl  main
  8000d76:	f7ff fc93 	bl	80006a0 <main>
@@ -2177,7 +2177,7 @@ __weak void HAL_Delay(uint32_t Delay)
   /* Add a freq to guarantee minimum wait */
   if (wait < HAL_MAX_DELAY)
  8000e2e:	68fb      	ldr	r3, [r7, #12]
- 8000e30:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 8000e30:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  8000e34:	d005      	beq.n	8000e42 <HAL_Delay+0x26>
   {
     wait += (uint32_t)(uwTickFreq);
@@ -2412,7 +2412,7 @@ __STATIC_INLINE uint32_t NVIC_EncodePriority (uint32_t PriorityGroup, uint32_t P
 
   return (
            ((PreemptPriority & (uint32_t)((1UL << (PreemptPriorityBits)) - 1UL)) << SubPriorityBits) |
- 8000f8c:	f04f 32ff 	mov.w	r2, #4294967295
+ 8000f8c:	f04f 32ff 	mov.w	r2, #4294967295	@ 0xffffffff
  8000f90:	69bb      	ldr	r3, [r7, #24]
  8000f92:	fa02 f303 	lsl.w	r3, r2, r3
  8000f96:	43da      	mvns	r2, r3
@@ -2421,7 +2421,7 @@ __STATIC_INLINE uint32_t NVIC_EncodePriority (uint32_t PriorityGroup, uint32_t P
  8000f9c:	697b      	ldr	r3, [r7, #20]
  8000f9e:	409a      	lsls	r2, r3
            ((SubPriority     & (uint32_t)((1UL << (SubPriorityBits    )) - 1UL)))
- 8000fa0:	f04f 31ff 	mov.w	r1, #4294967295
+ 8000fa0:	f04f 31ff 	mov.w	r1, #4294967295	@ 0xffffffff
  8000fa4:	697b      	ldr	r3, [r7, #20]
  8000fa6:	fa01 f303 	lsl.w	r3, r1, r3
  8000faa:	43d9      	mvns	r1, r3
@@ -20576,7 +20576,7 @@ void vListInitialise( List_t * const pxList )
 	ensure it remains at the end of the list. */
 	pxList->xListEnd.xItemValue = portMAX_DELAY;
  80078a2:	687b      	ldr	r3, [r7, #4]
- 80078a4:	f04f 32ff 	mov.w	r2, #4294967295
+ 80078a4:	f04f 32ff 	mov.w	r2, #4294967295	@ 0xffffffff
  80078a8:	609a      	str	r2, [r3, #8]
 
 	/* The list end next and previous pointers point to itself so we know
@@ -20717,7 +20717,7 @@ const TickType_t xValueOfInsertion = pxNewListItem->xItemValue;
 	first, and the algorithm slightly modified if necessary. */
 	if( xValueOfInsertion == portMAX_DELAY )
  8007942:	68bb      	ldr	r3, [r7, #8]
- 8007944:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 8007944:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  8007948:	d103      	bne.n	8007952 <vListInsert+0x20>
 	{
 		pxIterator = pxList->xListEnd.pxPrevious;
@@ -21480,7 +21480,7 @@ Queue_t * const pxQueue = xQueue;
  8007d62:	6b3b      	ldr	r3, [r7, #48]	@ 0x30
  8007d64:	f893 3044 	ldrb.w	r3, [r3, #68]	@ 0x44
  8007d68:	b25b      	sxtb	r3, r3
- 8007d6a:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 8007d6a:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  8007d6e:	d103      	bne.n	8007d78 <xQueueGenericSend+0x174>
  8007d70:	6b3b      	ldr	r3, [r7, #48]	@ 0x30
  8007d72:	2200      	movs	r2, #0
@@ -21488,7 +21488,7 @@ Queue_t * const pxQueue = xQueue;
  8007d78:	6b3b      	ldr	r3, [r7, #48]	@ 0x30
  8007d7a:	f893 3045 	ldrb.w	r3, [r3, #69]	@ 0x45
  8007d7e:	b25b      	sxtb	r3, r3
- 8007d80:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 8007d80:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  8007d84:	d103      	bne.n	8007d8e <xQueueGenericSend+0x18a>
  8007d86:	6b3b      	ldr	r3, [r7, #48]	@ 0x30
  8007d88:	2200      	movs	r2, #0
@@ -21728,7 +21728,7 @@ uint32_t ulOriginalBASEPRI, ulNewBASEPRI;
 			be done when the queue is unlocked later. */
 			if( cTxLock == queueUNLOCKED )
  8007ee4:	f997 3033 	ldrsb.w	r3, [r7, #51]	@ 0x33
- 8007ee8:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 8007ee8:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  8007eec:	d112      	bne.n	8007f14 <xQueueGenericSendFromISR+0x10c>
 						}
 					}
@@ -22019,7 +22019,7 @@ Queue_t * const pxQueue = xQueue;
  8008056:	6abb      	ldr	r3, [r7, #40]	@ 0x28
  8008058:	f893 3044 	ldrb.w	r3, [r3, #68]	@ 0x44
  800805c:	b25b      	sxtb	r3, r3
- 800805e:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 800805e:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  8008062:	d103      	bne.n	800806c <xQueueReceive+0x128>
  8008064:	6abb      	ldr	r3, [r7, #40]	@ 0x28
  8008066:	2200      	movs	r2, #0
@@ -22027,7 +22027,7 @@ Queue_t * const pxQueue = xQueue;
  800806c:	6abb      	ldr	r3, [r7, #40]	@ 0x28
  800806e:	f893 3045 	ldrb.w	r3, [r3, #69]	@ 0x45
  8008072:	b25b      	sxtb	r3, r3
- 8008074:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 8008074:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  8008078:	d103      	bne.n	8008082 <xQueueReceive+0x13e>
  800807a:	6abb      	ldr	r3, [r7, #40]	@ 0x28
  800807c:	2200      	movs	r2, #0
@@ -22675,7 +22675,7 @@ BaseType_t xReturn;
  8008390:	697b      	ldr	r3, [r7, #20]
  8008392:	f893 3044 	ldrb.w	r3, [r3, #68]	@ 0x44
  8008396:	b25b      	sxtb	r3, r3
- 8008398:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 8008398:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  800839c:	d103      	bne.n	80083a6 <vQueueWaitForMessageRestricted+0x2a>
  800839e:	697b      	ldr	r3, [r7, #20]
  80083a0:	2200      	movs	r2, #0
@@ -22683,7 +22683,7 @@ BaseType_t xReturn;
  80083a6:	697b      	ldr	r3, [r7, #20]
  80083a8:	f893 3045 	ldrb.w	r3, [r3, #69]	@ 0x45
  80083ac:	b25b      	sxtb	r3, r3
- 80083ae:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 80083ae:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  80083b2:	d103      	bne.n	80083bc <vQueueWaitForMessageRestricted+0x40>
  80083b4:	697b      	ldr	r3, [r7, #20]
  80083b6:	2200      	movs	r2, #0
@@ -22963,7 +22963,7 @@ BaseType_t xReturn;
 		else
 		{
 			xReturn = errCOULD_NOT_ALLOCATE_REQUIRED_MEMORY;
- 800851e:	f04f 33ff 	mov.w	r3, #4294967295
+ 800851e:	f04f 33ff 	mov.w	r3, #4294967295	@ 0xffffffff
  8008522:	61bb      	str	r3, [r7, #24]
 		}
 
@@ -23595,7 +23595,7 @@ BaseType_t xReturn;
 
 		xNextTaskUnblockTime = portMAX_DELAY;
  800883e:	4b15      	ldr	r3, [pc, #84]	@ (8008894 <vTaskStartScheduler+0xd4>)
- 8008840:	f04f 32ff 	mov.w	r2, #4294967295
+ 8008840:	f04f 32ff 	mov.w	r2, #4294967295	@ 0xffffffff
  8008844:	601a      	str	r2, [r3, #0]
 		xSchedulerRunning = pdTRUE;
  8008846:	4b14      	ldr	r3, [pc, #80]	@ (8008898 <vTaskStartScheduler+0xd8>)
@@ -23621,7 +23621,7 @@ BaseType_t xReturn;
  8008856:	e00f      	b.n	8008878 <vTaskStartScheduler+0xb8>
 		configASSERT( xReturn != errCOULD_NOT_ALLOCATE_REQUIRED_MEMORY );
  8008858:	697b      	ldr	r3, [r7, #20]
- 800885a:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 800885a:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  800885e:	d10b      	bne.n	8008878 <vTaskStartScheduler+0xb8>
 	__asm volatile
  8008860:	f04f 0350 	mov.w	r3, #80	@ 0x50
@@ -24050,7 +24050,7 @@ BaseType_t xSwitchRequired = pdFALSE;
 					next time through. */
 					xNextTaskUnblockTime = portMAX_DELAY; /*lint !e961 MISRA exception as the casts are only redundant for some ports. */
  8008a98:	4b36      	ldr	r3, [pc, #216]	@ (8008b74 <xTaskIncrementTick+0x15c>)
- 8008a9a:	f04f 32ff 	mov.w	r2, #4294967295
+ 8008a9a:	f04f 32ff 	mov.w	r2, #4294967295	@ 0xffffffff
  8008a9e:	601a      	str	r2, [r3, #0]
 					break;
  8008aa0:	e03e      	b.n	8008b20 <xTaskIncrementTick+0x108>
@@ -24442,7 +24442,7 @@ void vTaskPlaceOnEventList( List_t * const pxEventList, const TickType_t xTicksT
  8008cdc:	d002      	beq.n	8008ce4 <vTaskPlaceOnEventListRestricted+0x44>
 		{
 			xTicksToWait = portMAX_DELAY;
- 8008cde:	f04f 33ff 	mov.w	r3, #4294967295
+ 8008cde:	f04f 33ff 	mov.w	r3, #4294967295	@ 0xffffffff
  8008ce2:	60bb      	str	r3, [r7, #8]
 		}
 
@@ -24687,7 +24687,7 @@ BaseType_t xReturn;
 			if( *pxTicksToWait == portMAX_DELAY )
  8008e46:	683b      	ldr	r3, [r7, #0]
  8008e48:	681b      	ldr	r3, [r3, #0]
- 8008e4a:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 8008e4a:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  8008e4e:	d102      	bne.n	8008e56 <xTaskCheckForTimeOut+0x6a>
 			{
 				/* If INCLUDE_vTaskSuspend is set to 1 and the block time
@@ -25003,7 +25003,7 @@ static void prvCheckTasksWaitingTermination( void )
  8008fe0:	687b      	ldr	r3, [r7, #4]
  8008fe2:	334c      	adds	r3, #76	@ 0x4c
  8008fe4:	4618      	mov	r0, r3
- 8008fe6:	f001 ff79 	bl	800aedc <_reclaim_reent>
+ 8008fe6:	f001 ff9f 	bl	800af28 <_reclaim_reent>
 		#elif( tskSTATIC_AND_DYNAMIC_ALLOCATION_POSSIBLE != 0 ) /*lint !e731 !e9029 Macro has been consolidated for readability reasons. */
 		{
 			/* The task could have been allocated statically or dynamically, so
@@ -25089,7 +25089,7 @@ TCB_t *pxTCB;
 		there is an item in the delayed list. */
 		xNextTaskUnblockTime = portMAX_DELAY;
  8009054:	4b0a      	ldr	r3, [pc, #40]	@ (8009080 <prvResetNextTaskUnblockTime+0x3c>)
- 8009056:	f04f 32ff 	mov.w	r2, #4294967295
+ 8009056:	f04f 32ff 	mov.w	r2, #4294967295	@ 0xffffffff
  800905a:	601a      	str	r2, [r3, #0]
 		which the task at the head of the delayed list should be removed
 		from the Blocked state. */
@@ -25731,7 +25731,7 @@ const TickType_t xConstTickCount = xTickCount;
 	{
 		if( ( xTicksToWait == portMAX_DELAY ) && ( xCanBlockIndefinitely != pdFALSE ) )
  80093ce:	687b      	ldr	r3, [r7, #4]
- 80093d0:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 80093d0:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  80093d4:	d10a      	bne.n	80093ec <prvAddCurrentTaskToDelayedList+0x58>
  80093d6:	683b      	ldr	r3, [r7, #0]
  80093d8:	2b00      	cmp	r3, #0
@@ -27312,7 +27312,7 @@ volatile uint32_t ulDummy = 0;
 	configASSERT( uxCriticalNesting == ~0UL );
  8009c8a:	4b13      	ldr	r3, [pc, #76]	@ (8009cd8 <prvTaskExitError+0x58>)
  8009c8c:	681b      	ldr	r3, [r3, #0]
- 8009c8e:	f1b3 3fff 	cmp.w	r3, #4294967295
+ 8009c8e:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
  8009c92:	d00b      	beq.n	8009cac <prvTaskExitError+0x2c>
 	__asm volatile
  8009c94:	f04f 0350 	mov.w	r3, #80	@ 0x50
@@ -30580,129 +30580,129 @@ USBD_StatusTypeDef USBD_Get_USB_Status(HAL_StatusTypeDef hal_status)
  800aed6:	f803 1b01 	strb.w	r1, [r3], #1
  800aeda:	e7f9      	b.n	800aed0 <memset+0x4>
 
-0800aedc <_reclaim_reent>:
- 800aedc:	4b2d      	ldr	r3, [pc, #180]	@ (800af94 <_reclaim_reent+0xb8>)
- 800aede:	681b      	ldr	r3, [r3, #0]
- 800aee0:	4283      	cmp	r3, r0
- 800aee2:	b570      	push	{r4, r5, r6, lr}
- 800aee4:	4604      	mov	r4, r0
- 800aee6:	d053      	beq.n	800af90 <_reclaim_reent+0xb4>
- 800aee8:	69c3      	ldr	r3, [r0, #28]
- 800aeea:	b31b      	cbz	r3, 800af34 <_reclaim_reent+0x58>
- 800aeec:	68db      	ldr	r3, [r3, #12]
- 800aeee:	b163      	cbz	r3, 800af0a <_reclaim_reent+0x2e>
- 800aef0:	2500      	movs	r5, #0
- 800aef2:	69e3      	ldr	r3, [r4, #28]
- 800aef4:	68db      	ldr	r3, [r3, #12]
- 800aef6:	5959      	ldr	r1, [r3, r5]
- 800aef8:	b9b1      	cbnz	r1, 800af28 <_reclaim_reent+0x4c>
- 800aefa:	3504      	adds	r5, #4
- 800aefc:	2d80      	cmp	r5, #128	@ 0x80
- 800aefe:	d1f8      	bne.n	800aef2 <_reclaim_reent+0x16>
- 800af00:	69e3      	ldr	r3, [r4, #28]
- 800af02:	4620      	mov	r0, r4
- 800af04:	68d9      	ldr	r1, [r3, #12]
- 800af06:	f000 f87b 	bl	800b000 <_free_r>
- 800af0a:	69e3      	ldr	r3, [r4, #28]
- 800af0c:	6819      	ldr	r1, [r3, #0]
- 800af0e:	b111      	cbz	r1, 800af16 <_reclaim_reent+0x3a>
- 800af10:	4620      	mov	r0, r4
- 800af12:	f000 f875 	bl	800b000 <_free_r>
- 800af16:	69e3      	ldr	r3, [r4, #28]
- 800af18:	689d      	ldr	r5, [r3, #8]
- 800af1a:	b15d      	cbz	r5, 800af34 <_reclaim_reent+0x58>
- 800af1c:	4629      	mov	r1, r5
- 800af1e:	4620      	mov	r0, r4
- 800af20:	682d      	ldr	r5, [r5, #0]
- 800af22:	f000 f86d 	bl	800b000 <_free_r>
- 800af26:	e7f8      	b.n	800af1a <_reclaim_reent+0x3e>
- 800af28:	680e      	ldr	r6, [r1, #0]
- 800af2a:	4620      	mov	r0, r4
- 800af2c:	f000 f868 	bl	800b000 <_free_r>
- 800af30:	4631      	mov	r1, r6
- 800af32:	e7e1      	b.n	800aef8 <_reclaim_reent+0x1c>
- 800af34:	6961      	ldr	r1, [r4, #20]
- 800af36:	b111      	cbz	r1, 800af3e <_reclaim_reent+0x62>
- 800af38:	4620      	mov	r0, r4
- 800af3a:	f000 f861 	bl	800b000 <_free_r>
- 800af3e:	69e1      	ldr	r1, [r4, #28]
- 800af40:	b111      	cbz	r1, 800af48 <_reclaim_reent+0x6c>
- 800af42:	4620      	mov	r0, r4
- 800af44:	f000 f85c 	bl	800b000 <_free_r>
- 800af48:	6b21      	ldr	r1, [r4, #48]	@ 0x30
- 800af4a:	b111      	cbz	r1, 800af52 <_reclaim_reent+0x76>
- 800af4c:	4620      	mov	r0, r4
- 800af4e:	f000 f857 	bl	800b000 <_free_r>
- 800af52:	6b61      	ldr	r1, [r4, #52]	@ 0x34
- 800af54:	b111      	cbz	r1, 800af5c <_reclaim_reent+0x80>
- 800af56:	4620      	mov	r0, r4
- 800af58:	f000 f852 	bl	800b000 <_free_r>
- 800af5c:	6ba1      	ldr	r1, [r4, #56]	@ 0x38
- 800af5e:	b111      	cbz	r1, 800af66 <_reclaim_reent+0x8a>
- 800af60:	4620      	mov	r0, r4
- 800af62:	f000 f84d 	bl	800b000 <_free_r>
- 800af66:	6ca1      	ldr	r1, [r4, #72]	@ 0x48
- 800af68:	b111      	cbz	r1, 800af70 <_reclaim_reent+0x94>
+0800aedc <__libc_init_array>:
+ 800aedc:	b570      	push	{r4, r5, r6, lr}
+ 800aede:	4b0d      	ldr	r3, [pc, #52]	@ (800af14 <__libc_init_array+0x38>)
+ 800aee0:	4d0d      	ldr	r5, [pc, #52]	@ (800af18 <__libc_init_array+0x3c>)
+ 800aee2:	1b5b      	subs	r3, r3, r5
+ 800aee4:	109c      	asrs	r4, r3, #2
+ 800aee6:	2600      	movs	r6, #0
+ 800aee8:	42a6      	cmp	r6, r4
+ 800aeea:	d109      	bne.n	800af00 <__libc_init_array+0x24>
+ 800aeec:	f000 f8de 	bl	800b0ac <_init>
+ 800aef0:	4d0a      	ldr	r5, [pc, #40]	@ (800af1c <__libc_init_array+0x40>)
+ 800aef2:	4b0b      	ldr	r3, [pc, #44]	@ (800af20 <__libc_init_array+0x44>)
+ 800aef4:	1b5b      	subs	r3, r3, r5
+ 800aef6:	109c      	asrs	r4, r3, #2
+ 800aef8:	2600      	movs	r6, #0
+ 800aefa:	42a6      	cmp	r6, r4
+ 800aefc:	d105      	bne.n	800af0a <__libc_init_array+0x2e>
+ 800aefe:	bd70      	pop	{r4, r5, r6, pc}
+ 800af00:	f855 3b04 	ldr.w	r3, [r5], #4
+ 800af04:	4798      	blx	r3
+ 800af06:	3601      	adds	r6, #1
+ 800af08:	e7ee      	b.n	800aee8 <__libc_init_array+0xc>
+ 800af0a:	f855 3b04 	ldr.w	r3, [r5], #4
+ 800af0e:	4798      	blx	r3
+ 800af10:	3601      	adds	r6, #1
+ 800af12:	e7f2      	b.n	800aefa <__libc_init_array+0x1e>
+ 800af14:	0800b1ac 	.word	0x0800b1ac
+ 800af18:	0800b1ac 	.word	0x0800b1ac
+ 800af1c:	0800b1ac 	.word	0x0800b1ac
+ 800af20:	0800b1b0 	.word	0x0800b1b0
+
+0800af24 <__retarget_lock_acquire_recursive>:
+ 800af24:	4770      	bx	lr
+
+0800af26 <__retarget_lock_release_recursive>:
+ 800af26:	4770      	bx	lr
+
+0800af28 <_reclaim_reent>:
+ 800af28:	4b2d      	ldr	r3, [pc, #180]	@ (800afe0 <_reclaim_reent+0xb8>)
+ 800af2a:	681b      	ldr	r3, [r3, #0]
+ 800af2c:	4283      	cmp	r3, r0
+ 800af2e:	b570      	push	{r4, r5, r6, lr}
+ 800af30:	4604      	mov	r4, r0
+ 800af32:	d053      	beq.n	800afdc <_reclaim_reent+0xb4>
+ 800af34:	69c3      	ldr	r3, [r0, #28]
+ 800af36:	b31b      	cbz	r3, 800af80 <_reclaim_reent+0x58>
+ 800af38:	68db      	ldr	r3, [r3, #12]
+ 800af3a:	b163      	cbz	r3, 800af56 <_reclaim_reent+0x2e>
+ 800af3c:	2500      	movs	r5, #0
+ 800af3e:	69e3      	ldr	r3, [r4, #28]
+ 800af40:	68db      	ldr	r3, [r3, #12]
+ 800af42:	5959      	ldr	r1, [r3, r5]
+ 800af44:	b9b1      	cbnz	r1, 800af74 <_reclaim_reent+0x4c>
+ 800af46:	3504      	adds	r5, #4
+ 800af48:	2d80      	cmp	r5, #128	@ 0x80
+ 800af4a:	d1f8      	bne.n	800af3e <_reclaim_reent+0x16>
+ 800af4c:	69e3      	ldr	r3, [r4, #28]
+ 800af4e:	4620      	mov	r0, r4
+ 800af50:	68d9      	ldr	r1, [r3, #12]
+ 800af52:	f000 f855 	bl	800b000 <_free_r>
+ 800af56:	69e3      	ldr	r3, [r4, #28]
+ 800af58:	6819      	ldr	r1, [r3, #0]
+ 800af5a:	b111      	cbz	r1, 800af62 <_reclaim_reent+0x3a>
+ 800af5c:	4620      	mov	r0, r4
+ 800af5e:	f000 f84f 	bl	800b000 <_free_r>
+ 800af62:	69e3      	ldr	r3, [r4, #28]
+ 800af64:	689d      	ldr	r5, [r3, #8]
+ 800af66:	b15d      	cbz	r5, 800af80 <_reclaim_reent+0x58>
+ 800af68:	4629      	mov	r1, r5
  800af6a:	4620      	mov	r0, r4
- 800af6c:	f000 f848 	bl	800b000 <_free_r>
- 800af70:	6c61      	ldr	r1, [r4, #68]	@ 0x44
- 800af72:	b111      	cbz	r1, 800af7a <_reclaim_reent+0x9e>
- 800af74:	4620      	mov	r0, r4
- 800af76:	f000 f843 	bl	800b000 <_free_r>
- 800af7a:	6ae1      	ldr	r1, [r4, #44]	@ 0x2c
- 800af7c:	b111      	cbz	r1, 800af84 <_reclaim_reent+0xa8>
- 800af7e:	4620      	mov	r0, r4
- 800af80:	f000 f83e 	bl	800b000 <_free_r>
- 800af84:	6a23      	ldr	r3, [r4, #32]
- 800af86:	b11b      	cbz	r3, 800af90 <_reclaim_reent+0xb4>
- 800af88:	4620      	mov	r0, r4
- 800af8a:	e8bd 4070 	ldmia.w	sp!, {r4, r5, r6, lr}
- 800af8e:	4718      	bx	r3
- 800af90:	bd70      	pop	{r4, r5, r6, pc}
- 800af92:	bf00      	nop
- 800af94:	20000100 	.word	0x20000100
-
-0800af98 <__libc_init_array>:
- 800af98:	b570      	push	{r4, r5, r6, lr}
- 800af9a:	4b0d      	ldr	r3, [pc, #52]	@ (800afd0 <__libc_init_array+0x38>)
- 800af9c:	4d0d      	ldr	r5, [pc, #52]	@ (800afd4 <__libc_init_array+0x3c>)
- 800af9e:	1b5b      	subs	r3, r3, r5
- 800afa0:	109c      	asrs	r4, r3, #2
- 800afa2:	2600      	movs	r6, #0
- 800afa4:	42a6      	cmp	r6, r4
- 800afa6:	d109      	bne.n	800afbc <__libc_init_array+0x24>
- 800afa8:	f000 f880 	bl	800b0ac <_init>
- 800afac:	4d0a      	ldr	r5, [pc, #40]	@ (800afd8 <__libc_init_array+0x40>)
- 800afae:	4b0b      	ldr	r3, [pc, #44]	@ (800afdc <__libc_init_array+0x44>)
- 800afb0:	1b5b      	subs	r3, r3, r5
- 800afb2:	109c      	asrs	r4, r3, #2
- 800afb4:	2600      	movs	r6, #0
- 800afb6:	42a6      	cmp	r6, r4
- 800afb8:	d105      	bne.n	800afc6 <__libc_init_array+0x2e>
- 800afba:	bd70      	pop	{r4, r5, r6, pc}
- 800afbc:	f855 3b04 	ldr.w	r3, [r5], #4
- 800afc0:	4798      	blx	r3
- 800afc2:	3601      	adds	r6, #1
- 800afc4:	e7ee      	b.n	800afa4 <__libc_init_array+0xc>
- 800afc6:	f855 3b04 	ldr.w	r3, [r5], #4
- 800afca:	4798      	blx	r3
- 800afcc:	3601      	adds	r6, #1
- 800afce:	e7f2      	b.n	800afb6 <__libc_init_array+0x1e>
- 800afd0:	0800b1ac 	.word	0x0800b1ac
- 800afd4:	0800b1ac 	.word	0x0800b1ac
- 800afd8:	0800b1ac 	.word	0x0800b1ac
- 800afdc:	0800b1b0 	.word	0x0800b1b0
-
-0800afe0 <__retarget_lock_acquire_recursive>:
- 800afe0:	4770      	bx	lr
-
-0800afe2 <__retarget_lock_release_recursive>:
- 800afe2:	4770      	bx	lr
+ 800af6c:	682d      	ldr	r5, [r5, #0]
+ 800af6e:	f000 f847 	bl	800b000 <_free_r>
+ 800af72:	e7f8      	b.n	800af66 <_reclaim_reent+0x3e>
+ 800af74:	680e      	ldr	r6, [r1, #0]
+ 800af76:	4620      	mov	r0, r4
+ 800af78:	f000 f842 	bl	800b000 <_free_r>
+ 800af7c:	4631      	mov	r1, r6
+ 800af7e:	e7e1      	b.n	800af44 <_reclaim_reent+0x1c>
+ 800af80:	6961      	ldr	r1, [r4, #20]
+ 800af82:	b111      	cbz	r1, 800af8a <_reclaim_reent+0x62>
+ 800af84:	4620      	mov	r0, r4
+ 800af86:	f000 f83b 	bl	800b000 <_free_r>
+ 800af8a:	69e1      	ldr	r1, [r4, #28]
+ 800af8c:	b111      	cbz	r1, 800af94 <_reclaim_reent+0x6c>
+ 800af8e:	4620      	mov	r0, r4
+ 800af90:	f000 f836 	bl	800b000 <_free_r>
+ 800af94:	6b21      	ldr	r1, [r4, #48]	@ 0x30
+ 800af96:	b111      	cbz	r1, 800af9e <_reclaim_reent+0x76>
+ 800af98:	4620      	mov	r0, r4
+ 800af9a:	f000 f831 	bl	800b000 <_free_r>
+ 800af9e:	6b61      	ldr	r1, [r4, #52]	@ 0x34
+ 800afa0:	b111      	cbz	r1, 800afa8 <_reclaim_reent+0x80>
+ 800afa2:	4620      	mov	r0, r4
+ 800afa4:	f000 f82c 	bl	800b000 <_free_r>
+ 800afa8:	6ba1      	ldr	r1, [r4, #56]	@ 0x38
+ 800afaa:	b111      	cbz	r1, 800afb2 <_reclaim_reent+0x8a>
+ 800afac:	4620      	mov	r0, r4
+ 800afae:	f000 f827 	bl	800b000 <_free_r>
+ 800afb2:	6ca1      	ldr	r1, [r4, #72]	@ 0x48
+ 800afb4:	b111      	cbz	r1, 800afbc <_reclaim_reent+0x94>
+ 800afb6:	4620      	mov	r0, r4
+ 800afb8:	f000 f822 	bl	800b000 <_free_r>
+ 800afbc:	6c61      	ldr	r1, [r4, #68]	@ 0x44
+ 800afbe:	b111      	cbz	r1, 800afc6 <_reclaim_reent+0x9e>
+ 800afc0:	4620      	mov	r0, r4
+ 800afc2:	f000 f81d 	bl	800b000 <_free_r>
+ 800afc6:	6ae1      	ldr	r1, [r4, #44]	@ 0x2c
+ 800afc8:	b111      	cbz	r1, 800afd0 <_reclaim_reent+0xa8>
+ 800afca:	4620      	mov	r0, r4
+ 800afcc:	f000 f818 	bl	800b000 <_free_r>
+ 800afd0:	6a23      	ldr	r3, [r4, #32]
+ 800afd2:	b11b      	cbz	r3, 800afdc <_reclaim_reent+0xb4>
+ 800afd4:	4620      	mov	r0, r4
+ 800afd6:	e8bd 4070 	ldmia.w	sp!, {r4, r5, r6, lr}
+ 800afda:	4718      	bx	r3
+ 800afdc:	bd70      	pop	{r4, r5, r6, pc}
+ 800afde:	bf00      	nop
+ 800afe0:	20000100 	.word	0x20000100
 
 0800afe4 <memcpy>:
  800afe4:	440a      	add	r2, r1
  800afe6:	4291      	cmp	r1, r2
- 800afe8:	f100 33ff 	add.w	r3, r0, #4294967295
+ 800afe8:	f100 33ff 	add.w	r3, r0, #4294967295	@ 0xffffffff
  800afec:	d100      	bne.n	800aff0 <memcpy+0xc>
  800afee:	4770      	bx	lr
  800aff0:	b510      	push	{r4, lr}
@@ -30785,13 +30785,13 @@ USBD_StatusTypeDef USBD_Get_USB_Status(HAL_StatusTypeDef hal_status)
 
 0800b094 <__malloc_lock>:
  800b094:	4801      	ldr	r0, [pc, #4]	@ (800b09c <__malloc_lock+0x8>)
- 800b096:	f7ff bfa3 	b.w	800afe0 <__retarget_lock_acquire_recursive>
+ 800b096:	f7ff bf45 	b.w	800af24 <__retarget_lock_acquire_recursive>
  800b09a:	bf00      	nop
  800b09c:	2000a904 	.word	0x2000a904
 
 0800b0a0 <__malloc_unlock>:
  800b0a0:	4801      	ldr	r0, [pc, #4]	@ (800b0a8 <__malloc_unlock+0x8>)
- 800b0a2:	f7ff bf9e 	b.w	800afe2 <__retarget_lock_release_recursive>
+ 800b0a2:	f7ff bf40 	b.w	800af26 <__retarget_lock_release_recursive>
  800b0a6:	bf00      	nop
  800b0a8:	2000a904 	.word	0x2000a904
 
