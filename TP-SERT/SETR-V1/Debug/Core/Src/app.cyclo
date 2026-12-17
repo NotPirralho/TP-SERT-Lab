@@ -1,0 +1,6 @@
+../Core/Inc/app.h:18:20:time_reached	1
+../Core/Src/app.c:28:13:dwt_init	1
+../Core/Src/app.c:36:6:app_init	1
+../Core/Src/app.c:48:6:app_step	3
+../Core/Src/app.c:79:10:app_loops_per_sec	1
+../Core/Src/app.c:87:6:HAL_GPIO_EXTI_Callback	2

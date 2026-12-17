@@ -1,0 +1,4 @@
+../Core/Src/log.c:14:13:emit	16	static
+../Core/Src/log.c:27:6:log_printf	172	static
+../Core/Src/log.c:45:6:log_reply	144	static
+../Core/Src/log.c:56:10:log_lost_count	4	static

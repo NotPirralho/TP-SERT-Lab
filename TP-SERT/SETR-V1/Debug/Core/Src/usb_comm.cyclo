@@ -1,0 +1,8 @@
+../Core/Src/usb_comm.c:33:6:usb_comm_init	1
+../Core/Src/usb_comm.c:42:6:usb_comm_is_connected	3
+../Core/Src/usb_comm.c:48:6:usb_comm_write	1
+../Core/Src/usb_comm.c:53:6:usb_comm_poll	6
+../Core/Src/usb_comm.c:76:6:usb_comm_rx_isr	2
+../Core/Src/usb_comm.c:83:12:usb_comm_readline	8
+../Core/Src/usb_comm.c:120:10:usb_comm_rx_overflows	1
+../Core/Src/usb_comm.c:125:10:usb_comm_tx_used	1

@@ -1,0 +1,7 @@
+../Core/Src/ringbuf.c:8:6:rb_init	24	static
+../Core/Src/ringbuf.c:16:10:rb_used	16	static
+../Core/Src/ringbuf.c:21:10:rb_free	16	static
+../Core/Src/ringbuf.c:26:6:rb_write	32	static,ignoring_inline_asm
+../Core/Src/ringbuf.c:42:5:rb_getc	24	static,ignoring_inline_asm
+../Core/Src/ringbuf.c:54:10:rb_peek_contig	32	static
+../Core/Src/ringbuf.c:64:6:rb_consume	16	static,ignoring_inline_asm

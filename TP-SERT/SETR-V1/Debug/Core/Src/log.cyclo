@@ -1,0 +1,4 @@
+../Core/Src/log.c:14:13:emit	4
+../Core/Src/log.c:27:6:log_printf	4
+../Core/Src/log.c:45:6:log_reply	1
+../Core/Src/log.c:56:10:log_lost_count	1

@@ -1,0 +1,2 @@
+../Core/Src/cmd.c:16:13:cmd_execute	40	static
+../Core/Src/cmd.c:40:6:cmd_update	80	static
