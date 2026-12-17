@@ -194,6 +194,7 @@ C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/aparelho.h
  mdp:C:/Qt/6.12.0/mingw_64/include/QtNetwork/QNetworkAccessManager
  mdp:C:/Qt/6.12.0/mingw_64/include/QtNetwork/QSslConfiguration
  mdp:C:/Qt/6.12.0/mingw_64/include/QtNetwork/QSslPreSharedKeyAuthenticator
+ mdp:C:/Qt/6.12.0/mingw_64/include/QtNetwork/QUdpSocket
  mdp:C:/Qt/6.12.0/mingw_64/include/QtNetwork/qabstractsocket.h
  mdp:C:/Qt/6.12.0/mingw_64/include/QtNetwork/qhostaddress.h
  mdp:C:/Qt/6.12.0/mingw_64/include/QtNetwork/qhttpheaders.h
@@ -209,6 +210,7 @@ C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/aparelho.h
  mdp:C:/Qt/6.12.0/mingw_64/include/QtNetwork/qtnetwork-config.h
  mdp:C:/Qt/6.12.0/mingw_64/include/QtNetwork/qtnetworkexports.h
  mdp:C:/Qt/6.12.0/mingw_64/include/QtNetwork/qtnetworkglobal.h
+ mdp:C:/Qt/6.12.0/mingw_64/include/QtNetwork/qudpsocket.h
  mdp:C:/Qt/6.12.0/mingw_64/include/QtSerialPort/QSerialPort
  mdp:C:/Qt/6.12.0/mingw_64/include/QtSerialPort/qserialport.h
  mdp:C:/Qt/6.12.0/mingw_64/include/QtSerialPort/qserialportglobal.h

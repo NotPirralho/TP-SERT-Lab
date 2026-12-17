@@ -43,11 +43,24 @@ Aparelho::Aparelho(QWidget *parent) : QWidget(parent)
 
     // Controlos que simulam os sensores e o admin
     auto *spinOcupantes = new QSpinBox;
-    spinOcupantes->setRange(0, 5);
+    spinOcupantes->setRange(0, 30);
     connect(spinOcupantes, &QSpinBox::valueChanged, this, [this](int v) {
         ocupantes = v;
         desenhar();
         publicarEstado();
+    });
+
+    // PIVC: o programa em Python envia o número de ocupantes para a porta 5005
+    udp.bind(QHostAddress::LocalHost, 5005);
+    connect(&udp, &QUdpSocket::readyRead, this, [this, spinOcupantes] {
+        while (udp.hasPendingDatagrams()) {
+            QByteArray dados(udp.pendingDatagramSize(), 0);
+            udp.readDatagram(dados.data(), dados.size());
+            bool ok = false;
+            const int n = dados.toInt(&ok);
+            if (ok)
+                spinOcupantes->setValue(n);   // atualiza o ecrã e a Firebase
+        }
     });
 
     auto *spinAcel = new QDoubleSpinBox;

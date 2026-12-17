@@ -4,6 +4,7 @@
 #include <QNetworkAccessManager>
 #include <QSerialPort>
 #include <QTimer>
+#include <QUdpSocket>
 #include <QWidget>
 
 class Aparelho : public QWidget
@@ -31,6 +32,7 @@ private:
     QSerialPort porta;       // ligação à STM32
     QTimer timerLigacao;     // procura a placa
     QNetworkAccessManager rede;
+    QUdpSocket udp;          // recebe a contagem do programa de PIVC
     QTimer timerAvisos;      // pergunta à Firebase se há avisos novos
     QLabel *estadoFirebase;
     QString ultimoAviso;     // id + texto do último aviso mostrado
