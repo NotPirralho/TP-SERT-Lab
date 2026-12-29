@@ -1,5 +1,5 @@
-C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/EWIEGA46WW/moc_aparelho.cpp: C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/aparelho.h \
-  C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/moc_predefs.h \
+C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/EWIEGA46WW/moc_aparelho.cpp: C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/aparelho.h \
+  C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/moc_predefs.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/QFlags \
   C:/Qt/6.12.0/mingw_64/include/QtCore/QJsonObject \
   C:/Qt/6.12.0/mingw_64/include/QtCore/QList \

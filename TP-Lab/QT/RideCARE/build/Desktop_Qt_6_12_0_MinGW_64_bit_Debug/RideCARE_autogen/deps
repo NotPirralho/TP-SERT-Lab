@@ -754,17 +754,17 @@ RideCARE_autogen/timestamp: \
 	C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
 	C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
 	C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/CMakeLists.txt \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/aparelho.cpp \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/aparelho.h \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper/package-manager.cmake \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper/qtcreator-project.cmake \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeRCCompiler.cmake \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeSystem.cmake \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/moc_predefs.h \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/main.cpp \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/qrcodegen.cpp \
-	C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/qrcodegen.hpp \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/CMakeLists.txt \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/aparelho.cpp \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/aparelho.h \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper/package-manager.cmake \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper/qtcreator-project.cmake \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeRCCompiler.cmake \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeSystem.cmake \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/moc_predefs.h \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/main.cpp \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/qrcodegen.cpp \
+	C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/qrcodegen.hpp \
 	C:/Qt/Tools/CMake_64/bin/cmake.exe

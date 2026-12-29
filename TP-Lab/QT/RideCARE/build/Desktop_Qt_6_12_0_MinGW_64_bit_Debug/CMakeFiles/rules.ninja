@@ -42,7 +42,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = C:\Qt\Tools\CMake_64\bin\cmake.exe --regenerate-during-build -SC:\Users\biaaf\Downloads\RideCARE_aparelho_v3\RideCARE -BC:\Users\biaaf\Downloads\RideCARE_aparelho_v3\RideCARE\build\Desktop_Qt_6_12_0_MinGW_64_bit_Debug
+  command = C:\Qt\Tools\CMake_64\bin\cmake.exe --regenerate-during-build -SC:\Users\biaaf\Documents\GitHub\TP-SERT-Lab\TP-Lab\QT\RideCARE -BC:\Users\biaaf\Documents\GitHub\TP-SERT-Lab\TP-Lab\QT\RideCARE\build\Desktop_Qt_6_12_0_MinGW_64_bit_Debug
   description = Re-running CMake...
   generator = 1
 

@@ -1,0 +1,2 @@
+../Core/Src/usb_tx.c:16:6:usb_tx_init	8	static
+../Core/Src/usb_tx.c:21:6:usb_send	24	static

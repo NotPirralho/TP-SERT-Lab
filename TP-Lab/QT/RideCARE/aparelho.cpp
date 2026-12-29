@@ -4,6 +4,9 @@
 #include <QDoubleSpinBox>
 #include <QFormLayout>
 #include <QImage>
+#include <QRandomGenerator>
+#include <algorithm>
+#include <cmath>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QNetworkReply>
@@ -17,6 +20,8 @@
 static const QString FIREBASE =
     "https://ridecare-ccfd7-default-rtdb.europe-west1.firebasedatabase.app/";
 static const QString VIATURA = "V01";
+static const int LIMIAR_MG = 100;      // acima disto a aceleração deixa de ser "constante"
+static const int LIMIAR_MOVIMENTO = 80; // variação (mg) que indica vibração = em movimento
 
 Aparelho::Aparelho(QWidget *parent) : QWidget(parent)
 {
@@ -67,14 +72,9 @@ Aparelho::Aparelho(QWidget *parent) : QWidget(parent)
     spinAcel->setRange(-5, 5);
     spinAcel->setSingleStep(0.5);
     connect(spinAcel, &QDoubleSpinBox::valueChanged, this, [this](double v) {
-        aceleracaoValor = v;
         aceleracao = v > 0.5 ? "POSITIVA" : v < -0.5 ? "NEGATIVA" : "CONSTANTE";
         desenhar();
         publicarEstado();
-        // histórico para os gráficos da app
-        enviar("POST", "aceleracaoHistorico/" + VIATURA,
-               {{"valor", v},
-                {"timestamp", QJsonObject{{".sv", "timestamp"}}}});
     });
 
     auto *editAviso = new QLineEdit;
@@ -126,6 +126,21 @@ Aparelho::Aparelho(QWidget *parent) : QWidget(parent)
     timerLigacao.start(2000);
     ligarPlaca();
 
+    // Acelerómetro (da placa) e GPS simulado
+    textoAcel = new QLabel("Acelerómetro: sem dados");
+    textoGps = new QLabel;
+    layout->addWidget(textoAcel);
+    layout->addWidget(textoGps);
+    connect(&timerGps, &QTimer::timeout, this, [this] {
+        // passeio aleatório à volta da posição anterior (cerca de 30 m por passo)
+        lat += (QRandomGenerator::global()->generateDouble() - 0.5) * 0.0006;
+        lon += (QRandomGenerator::global()->generateDouble() - 0.5) * 0.0006;
+        textoGps->setText(QString("GPS (simulado): %1, %2").arg(lat, 0, 'f', 5).arg(lon, 0, 'f', 5));
+        publicarEstado();
+    });
+    timerGps.start(3000);
+    textoGps->setText(QString("GPS (simulado): %1, %2").arg(lat, 0, 'f', 5).arg(lon, 0, 'f', 5));
+
     // Firebase
     estadoFirebase = new QLabel("Firebase: a ligar...");
     estadoFirebase->setWordWrap(true);
@@ -145,9 +160,9 @@ void Aparelho::ligarPlaca()
     QString vistas;
     for (const QSerialPortInfo &info : QSerialPortInfo::availablePorts()) {
         vistas += QString("\n%1 (%2:%3)")
-                      .arg(info.portName())
-                      .arg(info.vendorIdentifier(), 4, 16, QChar('0'))
-                      .arg(info.productIdentifier(), 4, 16, QChar('0'));
+        .arg(info.portName())
+            .arg(info.vendorIdentifier(), 4, 16, QChar('0'))
+            .arg(info.productIdentifier(), 4, 16, QChar('0'));
         if (info.vendorIdentifier() != 0x0483)     // 0483 = STMicroelectronics
             continue;
         porta.setPort(info);
@@ -166,11 +181,58 @@ void Aparelho::ligarPlaca()
 
 void Aparelho::lerPlaca()
 {
-    for (char c : porta.readAll()) {
-        if (c == 'P')
+    bufferSerie += porta.readAll();
+    int fim;
+    while ((fim = bufferSerie.indexOf('\n')) >= 0) {
+        const QByteArray linha = bufferSerie.left(fim).trimmed();
+        bufferSerie.remove(0, fim + 1);
+        if (linha == "P") {
             premido();
-        else if (c == 'R')
+        } else if (linha == "R") {
             largado();
+        } else if (linha.startsWith("C,")) {          // chip não reconhecido (diagnóstico)
+            textoAcel->setText("Acelerómetro: chip não reconhecido (WHO_AM_I = 0x" + linha.mid(2) + ")");
+        } else if (linha.startsWith("A,")) {          // A,x,y,z (em mg)
+            const QList<QByteArray> p = linha.split(',');
+            if (p.size() == 4)
+                novaAmostra(p[1].toInt(), p[2].toInt(), p[3].toInt());
+        }
+    }
+}
+
+void Aparelho::novaAmostra(int x, int y, int z)
+{
+    textoAcel->setText(QString("Acelerómetro (mg): x=%1  y=%2  z=%3").arg(x).arg(y).arg(z));
+
+    amostrasX.append(x);
+    magnitudes.append(int(std::sqrt(double(x) * x + double(y) * y + double(z) * z)));
+    if (amostrasX.size() > 20) {
+        amostrasX.removeFirst();
+        magnitudes.removeFirst();
+    }
+    if (amostrasX.size() < 20)
+        return;                                          // espera 2 s (10 leituras por segundo)
+
+    if (!baseFeita) {                                    // calibração: placa parada no arranque
+        int soma = 0;
+        for (int v : amostrasX) soma += v;
+        baseX = soma / amostrasX.size();
+        baseFeita = true;
+    }
+
+    int soma5 = 0;                                       // média das últimas 5 leituras
+    for (int i = amostrasX.size() - 5; i < amostrasX.size(); ++i) soma5 += amostrasX[i];
+    const int delta = soma5 / 5 - baseX;                 // eixo X = direção da viatura
+    const QString classe = delta > LIMIAR_MG ? "POSITIVA" : delta < -LIMIAR_MG ? "NEGATIVA" : "CONSTANTE";
+
+    const auto [minimo, maximo] = std::minmax_element(magnitudes.begin(), magnitudes.end());
+    const bool mexe = (*maximo - *minimo) > LIMIAR_MOVIMENTO;
+
+    if (classe != aceleracao || mexe != emMovimento) {
+        aceleracao = classe;
+        emMovimento = mexe;
+        desenhar();
+        publicarEstado();
     }
 }
 
@@ -245,13 +307,14 @@ void Aparelho::enviar(const QByteArray &metodo, const QString &caminho, const QJ
 
 void Aparelho::publicarEstado()
 {
-    // PATCH (e não PUT) para não apagar lat/lng nem outros campos de estado/<viatura>
-    enviar("PATCH", "estado/" + VIATURA,
+    enviar("PUT", "estado/" + VIATURA,
            {{"ocupantes", ocupantes},
-            {"aceleracao", aceleracaoValor},
-            {"tendencia", aceleracao},
+            {"aceleracao", aceleracao},
             {"emergencia", emergencia},
-            {"timestamp", QJsonObject{{".sv", "timestamp"}}}});
+            {"emMovimento", emMovimento},
+            {"lat", lat},
+            {"lon", lon},
+            {"timestamp", QJsonObject{{".sv", "timestamp"}}}});   // hora do servidor
 }
 
 void Aparelho::registarEmergencia()

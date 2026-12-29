@@ -1,19 +1,19 @@
 {
 	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
-	"BUILD_DIR" : "C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen",
-	"CMAKE_BINARY_DIR" : "C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug",
-	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug",
-	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE",
+	"BUILD_DIR" : "C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen",
+	"CMAKE_BINARY_DIR" : "C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE",
 	"CMAKE_EXECUTABLE" : "C:/Qt/Tools/CMake_64/bin/cmake.exe",
 	"CMAKE_LIST_FILES" : 
 	[
-		"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/CMakeLists.txt",
-		"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper/qtcreator-project.cmake",
-		"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper/package-manager.cmake",
+		"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/CMakeLists.txt",
+		"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper/qtcreator-project.cmake",
+		"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper/package-manager.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystem.cmake.in",
-		"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeSystem.cmake",
-		"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake",
+		"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeSystem.cmake",
+		"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Initialize.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake",
@@ -66,7 +66,7 @@
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindBinUtils.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-FindBinUtils.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompiler.cmake.in",
-		"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
+		"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInformation.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeGenericSystem.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeInitializeConfigs.cmake",
@@ -81,7 +81,7 @@
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineRCCompiler.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCCompiler.cmake.in",
-		"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeRCCompiler.cmake",
+		"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeRCCompiler.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCInformation.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-windres.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestRCCompiler.cmake",
@@ -98,7 +98,7 @@
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerSupport.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/FeatureTesting.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompiler.cmake.in",
-		"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
+		"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX-ABI.cmake",
 		"C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersion.cmake",
 		"C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersionImpl.cmake",
@@ -451,28 +451,28 @@
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
 		"C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/Qt6Dependencies.cmake"
 	],
-	"CMAKE_SOURCE_DIR" : "C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE",
+	"CMAKE_SOURCE_DIR" : "C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE",
 	"CROSS_CONFIG" : false,
-	"DEP_FILE" : "C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/deps",
+	"DEP_FILE" : "C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "RideCARE_autogen/timestamp",
 	"HEADERS" : 
 	[
 		[
-			"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/aparelho.h",
+			"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/aparelho.h",
 			"Mu",
 			"EWIEGA46WW/moc_aparelho.cpp",
 			null
 		],
 		[
-			"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/qrcodegen.hpp",
+			"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/qrcodegen.hpp",
 			"Mu",
 			"EWIEGA46WW/moc_qrcodegen.cpp",
 			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-	"INCLUDE_DIR" : "C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/include",
-	"MOC_COMPILATION_FILE" : "C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/mocs_compilation.cpp",
+	"INCLUDE_DIR" : "C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/include",
+	"MOC_COMPILATION_FILE" : "C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : 
 	[
 		"MINGW_HAS_SECURE_API=1",
@@ -532,31 +532,31 @@
 		"-c",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp"
 	],
-	"MOC_PREDEFS_FILE" : "C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/moc_predefs.h",
+	"MOC_PREDEFS_FILE" : "C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/RideCARE_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : [],
 	"MULTI_CONFIG" : false,
 	"PARALLEL" : 10,
-	"PARSE_CACHE_FILE" : "C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/RideCARE_autogen.dir/ParseCache.txt",
+	"PARSE_CACHE_FILE" : "C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/RideCARE_autogen.dir/ParseCache.txt",
 	"QT_MOC_EXECUTABLE" : "C:/Qt/6.12.0/mingw_64/bin/moc.exe",
 	"QT_UIC_EXECUTABLE" : "",
 	"QT_VERSION_MAJOR" : 6,
 	"QT_VERSION_MINOR" : 12,
-	"SETTINGS_FILE" : "C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/RideCARE_autogen.dir/AutogenUsed.txt",
+	"SETTINGS_FILE" : "C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/RideCARE_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
 		[
-			"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/aparelho.cpp",
+			"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/aparelho.cpp",
 			"Mu",
 			null
 		],
 		[
-			"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/main.cpp",
+			"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/main.cpp",
 			"Mu",
 			null
 		],
 		[
-			"C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/qrcodegen.cpp",
+			"C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/qrcodegen.cpp",
 			"Mu",
 			null
 		]

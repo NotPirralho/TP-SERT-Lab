@@ -1,0 +1,6 @@
+../Core/Src/accel.c:20:13:escrever	32	static
+../Core/Src/accel.c:29:13:ler	48	static
+../Core/Src/accel.c:42:12:ler_mg	32	static
+../Core/Src/accel.c:65:12:detetar_chip	32	static
+../Core/Src/accel.c:79:13:accel_task	80	static
+../Core/Src/accel.c:103:6:accel_init	16	static

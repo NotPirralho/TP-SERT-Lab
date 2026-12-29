@@ -6,12 +6,9 @@
 #include "main.h"
 #include "FreeRTOS.h"
 #include "task.h"
-#include "usb_device.h"
-#include "usbd_cdc_if.h"
+#include "usb_tx.h"
 
 #define DEBOUNCE_MS 30
-
-extern USBD_HandleTypeDef hUsbDeviceFS;
 
 static TaskHandle_t s_task;
 
@@ -28,12 +25,8 @@ void button_isr(void)
 
 static void send(char c)
 {
-  static uint8_t msg[2];   /* static: o envio USB continua depois de sair */
-
-  if (hUsbDeviceFS.dev_state != USBD_STATE_CONFIGURED) return;  /* sem PC ligado */
-  msg[0] = (uint8_t)c;
-  msg[1] = '\n';
-  (void)CDC_Transmit_FS(msg, 2);
+  uint8_t msg[2] = { (uint8_t)c, '\n' };
+  usb_send(msg, 2);
 }
 
 static void button_task(void *arg)
@@ -58,6 +51,7 @@ static void button_task(void *arg)
 
 void button_init(void)
 {
+  usb_tx_init();
   BaseType_t ok = xTaskCreate(button_task, "Button", 256, NULL, 4, &s_task);
   configASSERT(ok == pdPASS);
   (void)ok;

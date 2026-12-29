@@ -1,4 +1,4 @@
-# Install script for directory: C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE
+# Install script for directory: C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -52,6 +52,6 @@ endif()
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-  file(WRITE "C:/Users/biaaf/Downloads/RideCARE_aparelho_v3/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "C:/Users/biaaf/Documents/GitHub/TP-SERT-Lab/TP-Lab/QT/RideCARE/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

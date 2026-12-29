@@ -1,0 +1,6 @@
+../Core/Src/accel.c:20:13:escrever	1
+../Core/Src/accel.c:29:13:ler	4
+../Core/Src/accel.c:42:12:ler_mg	3
+../Core/Src/accel.c:65:12:detetar_chip	3
+../Core/Src/accel.c:79:13:accel_task	4
+../Core/Src/accel.c:103:6:accel_init	1

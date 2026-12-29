@@ -1,0 +1,2 @@
+../Core/Src/usb_tx.c:16:6:usb_tx_init	2
+../Core/Src/usb_tx.c:21:6:usb_send	6
